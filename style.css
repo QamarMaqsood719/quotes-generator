@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Elms Sans", sans-serif;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(206, 205, 205);
+}
+
+.quote_box {
+    width: 700px;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: white;
+    box-shadow: 3px 3px 7px rgb(176, 176, 176);
+}
+
+.quote_box h1 {
+    color: #495057;
+    font-size: 2.4rem;
+    position: relative;
+}
+
+.quote_box h1::after {
+    left: 44%;
+    content: '';
+    width: 90px;
+    height: 3px;
+    bottom: 2px;
+    border-radius: 3px;
+    background-color: purple;
+    position: absolute;
+}
+
+.quote_box blockquote {
+    padding: 10px;
+    font-size: 26px;
+    margin-top: 28px;
+    min-height: 110px;
+    /* background-color: red; */
+}
+
+.quote_box blockquote::before, .quote_box blockquote::after {
+    content: '"';
+}
+
+.quote_box span {
+    float: right;
+    display: block;
+    margin-top: 10px;
+    padding: 4px 18px;
+    position: relative;
+}
+
+.quote_box span::before {
+    content: '-';
+    color: purple;
+    font-size: 2rem;
+}
+
+.quote_box div {
+    gap: 20px;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    /* background-color: red; */
+    justify-content: center;
+}
+
+.quotes_btns {
+    border: none;
+    cursor: pointer;
+    border-radius: 22px;
+    padding: 12px 24px;
+}
+
+.new_btn {
+    color: #f8f9fa;
+    background-color: #212529;
+}
+
+.tweet_btn {
+    color: #212529;
+    background-color: #f8f9fa;
+    border: 1px solid #212529;
+}

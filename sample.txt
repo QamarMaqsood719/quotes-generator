@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="quote_container">
+            <h1>Quote of the Day!</h1>
+
+            <div class="quote">
+                <p class="quote_lines">Lorem ipsum dolor sit.</p>
+            </div>
+
+            <div class="btns">
+                <button class="new_btn btn_child">New Quote</button>
+                <button class="twitter_btn btn_child">Twitter</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100vh;
+    overflow: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0077b6;
+}
+
+.quote_container {
+    gap: 30px;
+    width: 600px;
+    height: 300px;
+    display: flex;
+    padding: 18px 0px;
+    font-size: 1.3rem;
+    border-radius: 6px;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    background-color: #effbfe;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.quote_container h1 {
+    color: #003566;
+}
+
+.quote {
+    height: auto;
+    width: 500px;
+    padding: 14px;
+    background-color: red;
+}
+
+.btns {
+    padding: 10px;
+    margin-top: 30px;
+}
+
+.btn_child {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 18px;
+    padding: 14px 26px;
+    border-radius: 24px;
+}
+
+.new_btn {
+    color: #dee2e6;
+    background-color: #212529;
+}
+
+.twitter_btn {
+    border: 1px solid #212529;
+    background-color: white;
+}
+
+
+
+const quoteBox = document.querySelector(".quote");
+const quoteLines = document.querySelector(".quote_lines");
+const newBtn = document.querySelector(".new_btn");
+const twitterBtn = document.querySelector(".new_btn");
+
+newBtn.addEventListener("click", () => {
+    let count = 0;
+    count++;
+    console.log(count);
+})
